@@ -1,0 +1,21 @@
+.main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ff4757;
+    /* Food delivery crimson accent */
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: #4b5563;
+}
